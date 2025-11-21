@@ -1,6 +1,6 @@
 # EjerciciosPracticosU3
 # UNIDAD 3
 
-|  Nº | Actividad  Listas                                       | Ver                                                 |
+|  Nº | Actividades                                       | Ver                                                 |
 | :-: | :------------------------------------------------ | :-------------------------------------------------- |
-|  1  | Ejercicio 1 Listas —  | [📄 Abrir Ejercicio](./Ejercicio1)      |
+|  1  | Ejercicio Identificacion de Elementos de un Arbol —  | [📄 Abrir Pdf](./Identificacion-de-Elementos-de-un-Arbol.pdf)      |
